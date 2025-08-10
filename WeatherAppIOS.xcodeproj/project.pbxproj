@@ -83,6 +83,41 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		E688F1502E48F2AF00E74C12 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				E6C980032E44919F00A5C980 /* WeatherIconView.swift */,
+				E6C97FFF2E44915800A5C980 /* WeatherView.swift */,
+				E6C980012E44918200A5C980 /* SearchView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		E688F1512E48F2D500E74C12 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				E6C97FFB2E44911700A5C980 /* APIService.swift */,
+				E6C97FF72E4490BD00A5C980 /* WeatherResponse.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		E688F1522E48F2FA00E74C12 /* Uitility */ = {
+			isa = PBXGroup;
+			children = (
+				E6C97FFD2E44913800A5C980 /* WeatherCache.swift */,
+			);
+			path = Uitility;
+			sourceTree = "<group>";
+		};
+		E688F1532E48F32500E74C12 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				E6C97FF92E4490E700A5C980 /* WeatherViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
 		E6C97FC12E44909400A5C980 = {
 			isa = PBXGroup;
 			children = (
@@ -106,14 +141,11 @@
 		E6C97FCC2E44909400A5C980 /* WeatherAppIOS */ = {
 			isa = PBXGroup;
 			children = (
+				E688F1532E48F32500E74C12 /* ViewModel */,
+				E688F1522E48F2FA00E74C12 /* Uitility */,
+				E688F1512E48F2D500E74C12 /* Service */,
+				E688F1502E48F2AF00E74C12 /* View */,
 				E6C97FCD2E44909400A5C980 /* WeatherAppIOSApp.swift */,
-				E6C97FF72E4490BD00A5C980 /* WeatherResponse.swift */,
-				E6C97FF92E4490E700A5C980 /* WeatherViewModel.swift */,
-				E6C97FFB2E44911700A5C980 /* APIService.swift */,
-				E6C97FFD2E44913800A5C980 /* WeatherCache.swift */,
-				E6C97FFF2E44915800A5C980 /* WeatherView.swift */,
-				E6C980012E44918200A5C980 /* SearchView.swift */,
-				E6C980032E44919F00A5C980 /* WeatherIconView.swift */,
 				E6C97FD12E44909600A5C980 /* Assets.xcassets */,
 				E6C97FD32E44909600A5C980 /* Preview Content */,
 			);

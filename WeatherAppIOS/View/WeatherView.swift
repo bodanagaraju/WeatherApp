@@ -39,7 +39,7 @@ struct WeatherView: View {
                 }
                 .padding()
             }
-            .navigationTitle("Weather App")
+            .navigationTitle("🌤 Weather App")
             .refreshable {
                 if !viewModel.cityName.isEmpty {
                     await viewModel.fetchWeather(for: viewModel.cityName)
@@ -54,53 +54,6 @@ struct WeatherView: View {
         }
     }
 }
-
-//
-//struct WeatherView: View {
-//    @StateObject private var viewModel = WeatherViewModel()
-//    @State private var searchText = ""
-//    
-//    var body: some View {
-//        NavigationStack {
-//            VStack(spacing: 20) {
-//                SearchView(searchText: $searchText) {
-//                    Task {
-//                        await viewModel.fetchWeather(for: searchText)
-//                    }
-//                }
-//                
-//                if viewModel.isLoading {
-//                    ProgressView()
-//                        .padding()
-//                } else if let error = viewModel.errorMessage {
-//                    ErrorView(message: error)
-//                } else {
-//                    WeatherContentView(
-//                        cityName: viewModel.cityName,
-//                        temperature: viewModel.temperature,
-//                        condition: viewModel.weatherCondition,
-//                        iconName: viewModel.weatherIcon
-//                    )
-//                }
-//                
-//                Spacer()
-//            }
-//            .padding()
-//            .navigationTitle("Weather App")
-//            .refreshable {
-//                if !searchText.isEmpty {
-//                    await viewModel.fetchWeather(for: searchText)
-//                }
-//            }
-//            .onAppear {
-//                viewModel.loadLastSearch()
-//                if !viewModel.cityName.isEmpty {
-//                    searchText = viewModel.cityName
-//                }
-//            }
-//        }
-//    }
-//}
 
 struct ErrorView: View {
     let message: String

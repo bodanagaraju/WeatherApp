@@ -13,10 +13,11 @@ struct SearchView: View {
     var onSearch: () -> Void
     
     var body: some View {
-        HStack {
+        VStack {
             TextField("Enter city name", text: $searchText)
                 .textFieldStyle(.roundedBorder)
                 .submitLabel(.search)
+                .padding()
                 .onSubmit {
                     onSearch()
                 }

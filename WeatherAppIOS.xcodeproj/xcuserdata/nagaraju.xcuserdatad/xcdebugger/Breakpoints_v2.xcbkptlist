@@ -18,64 +18,6 @@
             endingLineNumber = "29"
             landmarkName = "fetchWeather(for:)"
             landmarkType = "7">
-            <Locations>
-               <Location
-                  uuid = "A59F011D-9E23-407A-B9F0-999D144BCF5A - 4fddf5139277fa1e"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(3) suspend resume partial function for WeatherAppIOS.APIService.fetchWeather(for: Swift.String) async throws -&gt; WeatherAppIOS.WeatherResponse"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/APIService.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "29"
-                  endingLineNumber = "29">
-               </Location>
-               <Location
-                  uuid = "A59F011D-9E23-407A-B9F0-999D144BCF5A - b97af4da2e6cf66d"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(4) await resume partial function for WeatherAppIOS.APIService.fetchWeather(for: Swift.String) async throws -&gt; WeatherAppIOS.WeatherResponse"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/APIService.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "29"
-                  endingLineNumber = "29">
-               </Location>
-               <Location
-                  uuid = "A59F011D-9E23-407A-B9F0-999D144BCF5A - e6aba0a0994f3618"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(5) suspend resume partial function for WeatherAppIOS.APIService.fetchWeather(for: Swift.String) async throws -&gt; WeatherAppIOS.WeatherResponse"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/APIService.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "29"
-                  endingLineNumber = "29">
-               </Location>
-               <Location
-                  uuid = "A59F011D-9E23-407A-B9F0-999D144BCF5A - b2d2891e1dbc9419"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(6) suspend resume partial function for WeatherAppIOS.APIService.fetchWeather(for: Swift.String) async throws -&gt; WeatherAppIOS.WeatherResponse"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/APIService.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "29"
-                  endingLineNumber = "29">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
@@ -108,36 +50,6 @@
             endingLineNumber = "32"
             landmarkName = "fetchWeather(for:)"
             landmarkType = "7">
-            <Locations>
-               <Location
-                  uuid = "EEAA8D24-4B2D-439F-9757-7D38E4A0E88E - e6aba0a0994f36e5"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(5) suspend resume partial function for WeatherAppIOS.APIService.fetchWeather(for: Swift.String) async throws -&gt; WeatherAppIOS.WeatherResponse"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/APIService.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "32"
-                  endingLineNumber = "32">
-               </Location>
-               <Location
-                  uuid = "EEAA8D24-4B2D-439F-9757-7D38E4A0E88E - e6aba0a0994f36e5"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(5) suspend resume partial function for WeatherAppIOS.APIService.fetchWeather(for: Swift.String) async throws -&gt; WeatherAppIOS.WeatherResponse"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/APIService.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "32"
-                  endingLineNumber = "32">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
@@ -154,52 +66,6 @@
             endingLineNumber = "21"
             landmarkName = "fetchWeather(for:)"
             landmarkType = "7">
-            <Locations>
-               <Location
-                  uuid = "DC7AF50C-788E-4B2D-87A4-3231FD8B3C1D - b70e1bcee49ebd14"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(1) suspend resume partial function for WeatherAppIOS.APIService.fetchWeather(for: Swift.String) async throws -&gt; WeatherAppIOS.WeatherResponse"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/APIService.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "21"
-                  endingLineNumber = "21">
-               </Location>
-               <Location
-                  uuid = "DC7AF50C-788E-4B2D-87A4-3231FD8B3C1D - de2cbb8bb0a4eb35"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "WeatherAppIOS.APIService.fetchWeather(for: Swift.String) async throws -&gt; WeatherAppIOS.WeatherResponse"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/APIService.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "21"
-                  endingLineNumber = "21">
-               </Location>
-            </Locations>
-         </BreakpointContent>
-      </BreakpointProxy>
-      <BreakpointProxy
-         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
-         <BreakpointContent
-            uuid = "6824EBFA-AB5A-449A-AD03-D8F97476D50B"
-            shouldBeEnabled = "Yes"
-            ignoreCount = "0"
-            continueAfterRunningActions = "No"
-            filePath = "WeatherAppIOS/APIService.swift"
-            startingColumnNumber = "9223372036854775807"
-            endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "37"
-            endingLineNumber = "37"
-            landmarkName = "fetchWeather(for:)"
-            landmarkType = "7">
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
@@ -212,8 +78,8 @@
             filePath = "WeatherAppIOS/WeatherView.swift"
             startingColumnNumber = "9223372036854775807"
             endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "121"
-            endingLineNumber = "121"
+            startingLineNumber = "74"
+            endingLineNumber = "74"
             landmarkName = "WeatherContentView"
             landmarkType = "14">
          </BreakpointContent>
@@ -228,8 +94,8 @@
             filePath = "WeatherAppIOS/WeatherView.swift"
             startingColumnNumber = "9223372036854775807"
             endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "122"
-            endingLineNumber = "122"
+            startingLineNumber = "75"
+            endingLineNumber = "75"
             landmarkName = "WeatherContentView"
             landmarkType = "14">
          </BreakpointContent>
@@ -244,8 +110,8 @@
             filePath = "WeatherAppIOS/WeatherView.swift"
             startingColumnNumber = "9223372036854775807"
             endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "126"
-            endingLineNumber = "126"
+            startingLineNumber = "79"
+            endingLineNumber = "79"
             landmarkName = "WeatherContentView"
             landmarkType = "14">
          </BreakpointContent>
@@ -260,40 +126,10 @@
             filePath = "WeatherAppIOS/WeatherView.swift"
             startingColumnNumber = "9223372036854775807"
             endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "128"
-            endingLineNumber = "128"
+            startingLineNumber = "81"
+            endingLineNumber = "81"
             landmarkName = "body"
             landmarkType = "24">
-            <Locations>
-               <Location
-                  uuid = "4A317C37-31C0-4B34-9D52-C409B3C77A1D - b1f9f533c10e0bbe"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "WeatherAppIOS.WeatherContentView.body.getter : some"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/WeatherView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "128"
-                  endingLineNumber = "128">
-               </Location>
-               <Location
-                  uuid = "4A317C37-31C0-4B34-9D52-C409B3C77A1D - a0a3bfae5c45225c"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "closure #1 () -&gt; SwiftUI.TupleView&lt;(SwiftUI.Text, WeatherAppIOS.WeatherIconView, SwiftUI.Text, SwiftUI.Text)&gt; in WeatherAppIOS.WeatherContentView.body.getter : some"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/WeatherView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "128"
-                  endingLineNumber = "128">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
@@ -306,26 +142,10 @@
             filePath = "WeatherAppIOS/WeatherView.swift"
             startingColumnNumber = "9223372036854775807"
             endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "133"
-            endingLineNumber = "133"
+            startingLineNumber = "86"
+            endingLineNumber = "86"
             landmarkName = "body"
             landmarkType = "24">
-         </BreakpointContent>
-      </BreakpointProxy>
-      <BreakpointProxy
-         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
-         <BreakpointContent
-            uuid = "1A675117-B443-4207-AEB1-36E32CC16ED1"
-            shouldBeEnabled = "Yes"
-            ignoreCount = "0"
-            continueAfterRunningActions = "No"
-            filePath = "WeatherAppIOS/WeatherView.swift"
-            startingColumnNumber = "9223372036854775807"
-            endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "78"
-            endingLineNumber = "78"
-            landmarkName = "unknown"
-            landmarkType = "0">
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
@@ -406,64 +226,6 @@
             endingLineNumber = "35"
             landmarkName = "fetchWeather(for:)"
             landmarkType = "7">
-            <Locations>
-               <Location
-                  uuid = "4DDB8A69-174C-41BF-8545-DD992C33205F - a212c12ec22d420f"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(1) suspend resume partial function for WeatherAppIOS.WeatherViewModel.fetchWeather(for: Swift.String) async -&gt; ()"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/WeatherViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "35"
-                  endingLineNumber = "35">
-               </Location>
-               <Location
-                  uuid = "4DDB8A69-174C-41BF-8545-DD992C33205F - f65d3cb0dc512205"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(2) await resume partial function for WeatherAppIOS.WeatherViewModel.fetchWeather(for: Swift.String) async -&gt; ()"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/WeatherViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "35"
-                  endingLineNumber = "35">
-               </Location>
-               <Location
-                  uuid = "4DDB8A69-174C-41BF-8545-DD992C33205F - 8b3b5a6c741e0e0d"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(3) suspend resume partial function for WeatherAppIOS.WeatherViewModel.fetchWeather(for: Swift.String) async -&gt; ()"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/WeatherViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "35"
-                  endingLineNumber = "35">
-               </Location>
-               <Location
-                  uuid = "4DDB8A69-174C-41BF-8545-DD992C33205F - 87d0a80b53f76c0c"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(4) suspend resume partial function for WeatherAppIOS.WeatherViewModel.fetchWeather(for: Swift.String) async -&gt; ()"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/WeatherViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "35"
-                  endingLineNumber = "35">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
@@ -512,36 +274,6 @@
             endingLineNumber = "48"
             landmarkName = "updateUI(with:)"
             landmarkType = "7">
-            <Locations>
-               <Location
-                  uuid = "8D1297FB-6896-418F-8CC2-450C4E55BD59 - c2b35ff232f91d22"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "WeatherAppIOS.WeatherViewModel.updateUI(with: WeatherAppIOS.WeatherResponse) -&gt; ()"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/WeatherViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "49"
-                  endingLineNumber = "49">
-               </Location>
-               <Location
-                  uuid = "8D1297FB-6896-418F-8CC2-450C4E55BD59 - c2b35ff232f91d22"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "WeatherAppIOS.WeatherViewModel.updateUI(with: WeatherAppIOS.WeatherResponse) -&gt; ()"
-                  moduleName = "WeatherAppIOS"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/nagaraju/Desktop/WeatherAppIOS/WeatherAppIOS/WeatherViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "49"
-                  endingLineNumber = "49">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
